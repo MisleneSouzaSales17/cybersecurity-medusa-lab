@@ -1,0 +1,12 @@
+﻿Validação de acesso realizada.
+Serviço: SMB
+Host: 192.168.56.102
+
+Usuário: msfadmin
+Senha: msfadmin
+
+Resultado:
+Autenticação realizada com sucesso.
+
+Validação:
+Listagem dos compartilhamentos SMB concluída sem erros.

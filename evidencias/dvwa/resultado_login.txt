@@ -1,0 +1,16 @@
+﻿Resultado dos Testes
+
+Login válido:
+admin / password
+
+Autenticação:
+Sucesso
+
+Sessão:
+Criada corretamente
+
+Comportamento:
+Aplicação permitiu acesso após credenciais válidas.
+
+Observação:
+Necessária manutenção da sessão para operações autenticadas.

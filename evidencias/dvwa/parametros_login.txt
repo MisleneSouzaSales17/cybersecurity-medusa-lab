@@ -1,0 +1,15 @@
+URL:
+http://192.168.56.102/dvwa/login.php
+
+Campos observados:
+
+username
+password
+
+Método:
+
+POST
+
+Observações:
+
+Aplicação utiliza sessão baseada em cookies.

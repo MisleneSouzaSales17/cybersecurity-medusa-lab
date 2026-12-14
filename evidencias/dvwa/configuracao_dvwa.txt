@@ -1,0 +1,9 @@
+Aplicação: DVWA
+
+IP: 192.168.56.102
+
+Nível de Segurança:
+Low
+
+Objetivo:
+Validar o comportamento do formulário de login sob testes controlados.

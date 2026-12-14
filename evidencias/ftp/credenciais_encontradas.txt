@@ -1,0 +1,7 @@
+Serviço: FTP
+Host: 192.168.56.102
+Usuário: msfadmin
+Senha: msfadmin
+
+Ambiente: Metasploitable 2
+Data: 14/12/2026
